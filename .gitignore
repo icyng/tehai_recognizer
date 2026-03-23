@@ -1,26 +1,18 @@
+# datasets
+data/auto_annotate/
+data/mj/
+data/org/
+data/*.yml
+
 # assets
-data/
-assets/outputs
+assets/outputs/*.txt
+assets/outputs/res
+assets/outputs/runs*
 assets/samples
 
-*.mp4
-*.avi
-*.mov
-*.png
-*.jpg
-*.jpeg
-*.txt
-!assets/result.png
-
 # models
-models/
-*.h5
-*.pt
-*.ckpt
-
-# logs
-runs*
-res/
+models/*.pt
 
 # others
+.venv/
 __pycache__/
