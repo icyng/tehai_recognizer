@@ -1,0 +1,26 @@
+# assets
+data/
+assets/outputs
+assets/samples
+
+*.mp4
+*.avi
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.txt
+!assets/result.png
+
+# models
+models/
+*.h5
+*.pt
+*.ckpt
+
+# logs
+runs*
+res/
+
+# others
+__pycache__/

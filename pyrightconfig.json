@@ -1,0 +1,13 @@
+{
+  "include": [
+    "usage.py",
+    "scripts",
+    "src"
+  ],
+  "extraPaths": [
+    "./src",
+    "./scripts"
+  ],
+  "venvPath": ".",
+  "venv": ".venv"
+}
